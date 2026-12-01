@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Technoholic 6.0 design tokens
+   Colours sampled from the poster: bright lime, deep forest green panels,
+   glowing borders and the warm cream sky behind the wordmark.
+   ========================================================================== */
+
+:root {
+  /* ----- brand greens ----- */
+  --green-950: #04240c;
+  --green-900: #072f12;
+  --green-850: #0a3a16;
+  --green-800: #0e4a1c;
+  --green-700: #14601f;
+  --green-600: #1d7a2a;
+  --green-500: #2c9a37;
+  --green-400: #4eb84a;
+  --green-300: #77d06a;
+  --lime-400: #b6e63a;
+  --lime-300: #ccf24a;
+  --lime-200: #ddff6b;
+  --lime-100: #f0ffb0;
+
+  /* ----- poster accents ----- */
+  --cream: #fdfaf0;
+  --cream-soft: #f2f7e4;
+  --sky: #cfe6cf;
+  --sky-warm: #e8f1d8;
+  --panel-cream: #f7f4e6;
+
+  /* ----- event accent colours ----- */
+  --accent-coding: #8bd11a;
+  --accent-poster: #2fd0a6;
+  --accent-reel: #e9c522;
+  --accent-expo: #63ade0;
+
+  /* ----- text ----- */
+  --ink: #062b10;
+  --ink-soft: #14401d;
+  --on-dark: #fbfff2;
+  --on-dark-soft: #eef9e0;
+  --on-dark-dim: #e2f2d0;
+
+  /* ----- feedback ----- */
+  --danger: #ffb4a1;
+  --danger-strong: #c5341a;
+  --focus: #eaff7a;
+
+  /* ----- surfaces & effects ----- */
+  --glass: rgba(255, 255, 255, 0.1);
+  --glass-strong: rgba(255, 255, 255, 0.16);
+  --stroke: rgba(180, 240, 130, 0.36);
+  --stroke-strong: rgba(199, 255, 128, 0.72);
+  --glow-lime: 0 0 22px rgba(160, 240, 60, 0.45), 0 0 48px rgba(90, 200, 40, 0.22);
+  --glow-soft: 0 18px 40px rgba(3, 26, 8, 0.35);
+  --panel-shadow: 0 24px 48px -28px rgba(2, 22, 6, 0.85);
+
+  /* ----- typography ----- */
+  --font-display: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+  --font-script: 'Yellowtail', 'Brush Script MT', cursive;
+  --font-body: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --step--1: clamp(0.78rem, 0.74rem + 0.2vw, 0.86rem);
+  --step-0: clamp(0.9rem, 0.85rem + 0.25vw, 1rem);
+  --step-1: clamp(1.05rem, 0.96rem + 0.45vw, 1.3rem);
+  --step-2: clamp(1.25rem, 1.05rem + 0.9vw, 1.75rem);
+  --step-3: clamp(1.5rem, 1.15rem + 1.6vw, 2.4rem);
+  --step-4: clamp(2rem, 1.3rem + 3vw, 3.6rem);
+  --step-5: clamp(2.8rem, 1.4rem + 6.4vw, 6.4rem);
+
+  /* ----- spacing scale ----- */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: clamp(3rem, 2rem + 5vw, 6rem);
+
+  /* ----- layout ----- */
+  --shell-max: 1180px;
+  --shell-pad: clamp(1rem, 0.4rem + 2.6vw, 2.5rem);
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --radius-xl: 34px;
+  --radius-pill: 999px;
+
+  --header-height: 74px;
+  --transition: 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition: 0ms linear;
+  }
+}
