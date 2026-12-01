@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07351e">
+  <title>Technoholic 6.0 | Where Knowledge Meets Innovation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="code" viewBox="0 0 64 64"><path d="m22 15-16 17 16 17M42 15l16 17-16 17M37 8 27 56"/></symbol>
+    <symbol id="picture" viewBox="0 0 64 64"><rect x="7" y="7" width="50" height="50" rx="3"/><circle cx="23" cy="23" r="5"/><path d="m12 49 15-15 9 9 8-10 10 16"/></symbol>
+    <symbol id="clapper" viewBox="0 0 64 64"><path d="M8 24h48v30H8zM7 14l46-9 3 13-47 9zM18 12l8 9M34 8l8 9"/><path d="m27 32 13 7-13 7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="cube" viewBox="0 0 64 64"><path d="m32 5 24 13v28L32 59 8 46V18zM8 18l24 14 24-14M32 32v27M20 12l24 13M44 12 20 25"/></symbol>
+    <symbol id="people" viewBox="0 0 48 40"><circle cx="24" cy="10" r="7" fill="currentColor" stroke="none"/><circle cx="9" cy="14" r="5" fill="currentColor" stroke="none"/><circle cx="39" cy="14" r="5" fill="currentColor" stroke="none"/><path d="M12 35v-5c0-7 5-12 12-12s12 5 12 12v5zM1 34v-4c0-6 4-10 10-10 2 0 4 .5 5 1.5-3 3-5 7-5 12.5zM47 34v-4c0-6-4-10-10-10-2 0-4 .5-5 1.5 3 3 5 7 5 12.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="college" viewBox="0 0 64 64"><path d="M5 23 32 7l27 16H5zm5 4h44M13 29v22m10-22v22m9-22v22m9-22v22m10-22v22M7 53h50M4 58h56"/></symbol>
+    <symbol id="hex" viewBox="0 0 64 64"><path d="m32 5 24 14v27L32 59 8 46V19zM32 17l13 7v15l-13 8-13-8V24z"/></symbol>
+  </svg>
+  <div class="site-shell" id="home">
+    <header class="institution-header">
+      <img class="college-emblem" src="assets/college-emblem.png" alt="Karmaveer Bhaurao Patil College emblem">
+      <div class="institution-copy"><div class="mandal">ADARSH VIKAS MANDAL</div><div class="college-name">KARMAVEER BHAURAO PATIL COLLEGE</div><div class="college-subtitle">Arts &amp; Commerce, Thane</div><div class="affiliation">Affiliated to University of Mumbai</div></div>
+      <img class="sdg-mark" src="assets/sdg-mark.png" alt="Sustainable Development Goals">
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Technoholic 6.0 home"><span class="brand-mark">T<span>✦</span></span><span>TECHNOHOLIC <b>6.0</b></span></a>
+      <div class="nav-links"><a class="nav-home" href="#home">Home</a><a href="#events">Events</a><a href="#about">About</a></div>
+      <button class="pill register" type="button" data-open="register-dialog">Register Now <span aria-hidden="true">➜</span></button>
+    </nav>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="presents"><span></span> PRESENTS <span></span></div>
+          <div class="hero-leaf" aria-hidden="true">❧</div>
+          <h1 id="hero-title">Technoholic</h1>
+          <p class="hero-tagline">Where Knowledge Meets Innovation...</p>
+          <p class="hero-powered">Powered by SDGs – Innovating for a Better Tomorrow</p>
+        </div>
+        <div class="countdown" aria-label="Poster countdown: 69 days, 88 hours, 88 minutes, 88 seconds">
+          <div><strong>69</strong><span>Days</span></div><div><strong>88</strong><span>Hours</span></div><div><strong>88</strong><span>Minutes</span></div><div><strong>88</strong><span>Seconds</span></div>
+        </div>
+      </section>
+
+      <div class="content-area">
+        <div class="college-count"><svg aria-hidden="true"><use href="#college"/></svg><span>Number of Colleges Participated : <strong>XX</strong></span></div>
+        <section class="events-section" id="events" aria-labelledby="events-title">
+          <h2 class="section-title" id="events-title"><span class="leaf" aria-hidden="true">❧</span> EVENTS <span class="leaf flip" aria-hidden="true">❧</span></h2>
+          <div class="event-grid">
+            <article class="event-card"><svg class="event-icon lime" aria-hidden="true"><use href="#code"/></svg><h3>VIBE CODING</h3><p>Code. Create. Vibe.</p><div class="participants"><svg aria-hidden="true"><use href="#people"/></svg><span>No. of Participants:<strong>250+</strong></span></div><button class="pill details" type="button" data-event="VIBE CODING" data-tagline="Code. Create. Vibe." data-count="250+">DETAILS <span aria-hidden="true">➜</span></button></article>
+            <article class="event-card"><svg class="event-icon mint" aria-hidden="true"><use href="#picture"/></svg><h3>POSTER</h3><p>Design. Express. Inspire.</p><div class="participants"><svg aria-hidden="true"><use href="#people"/></svg><span>No. of Participants:<strong>200+</strong></span></div><button class="pill details" type="button" data-event="POSTER" data-tagline="Design. Express. Inspire." data-count="200+">DETAILS <span aria-hidden="true">➜</span></button></article>
+            <article class="event-card"><svg class="event-icon yellow" aria-hidden="true"><use href="#clapper"/></svg><h3>REEL MAKING</h3><p>Shoot. Edit. Impress.</p><div class="participants"><svg aria-hidden="true"><use href="#people"/></svg><span>No. of Participants:<strong>180+</strong></span></div><button class="pill details" type="button" data-event="REEL MAKING" data-tagline="Shoot. Edit. Impress." data-count="180+">DETAILS <span aria-hidden="true">➜</span></button></article>
+            <article class="event-card"><svg class="event-icon blue" aria-hidden="true"><use href="#cube"/></svg><h3>PROJECT EXPO</h3><p>Build. Showcase. Innovate.</p><div class="participants"><svg aria-hidden="true"><use href="#people"/></svg><span>No. of Participants:<strong>220+</strong></span></div><button class="pill details" type="button" data-event="PROJECT EXPO" data-tagline="Build. Showcase. Innovate." data-count="220+">DETAILS <span aria-hidden="true">➜</span></button></article>
+          </div>
+        </section>
+
+        <section class="about-section" id="about" aria-labelledby="about-title">
+          <div class="about-copy"><h2 id="about-title">ABOUT <span class="leaf" aria-hidden="true">❧</span></h2><p>Technoholic is more than just an event – it’s a celebration of creativity, technology and talent. Join us for an exciting lineup of competitions, workshops and exhibitions where ideas turn into innovation, all in the spirit of the SDGs.</p><button class="pill know-more" type="button" data-open="about-dialog">Know More <span aria-hidden="true">➜</span></button></div>
+          <button class="video-card" type="button" id="video-button" aria-label="Watch previous edition"><span class="play-icon" aria-hidden="true">▶</span><span class="video-caption"><span aria-hidden="true">▶</span> Watch Previous Edition</span></button>
+        </section>
+
+        <section class="sponsors" aria-labelledby="sponsors-title"><h2 class="section-title" id="sponsors-title"><span class="leaf" aria-hidden="true">❧</span> SPONSORS <span class="leaf flip" aria-hidden="true">❧</span></h2><div class="sponsor-grid"><div><svg aria-hidden="true"><use href="#hex"/></svg><span>YOUR LOGO<br>HERE</span></div><div><svg aria-hidden="true"><use href="#hex"/></svg><span>YOUR LOGO<br>HERE</span></div><div><svg aria-hidden="true"><use href="#hex"/></svg><span>YOUR LOGO<br>HERE</span></div><div><svg aria-hidden="true"><use href="#hex"/></svg><span>YOUR LOGO<br>HERE</span></div></div></section>
+        <section class="social" aria-labelledby="social-title"><h2 class="section-title" id="social-title"><span class="leaf" aria-hidden="true">❧</span> SOCIAL MEDIA HANDLES <span class="leaf flip" aria-hidden="true">❧</span></h2><div class="social-list"><div><span class="social-icon instagram" aria-hidden="true"><span>◎</span></span><span>Instagram</span></div><div><span class="social-icon linkedin" aria-hidden="true">in</span><span>LinkedIn</span></div><div><span class="social-icon youtube" aria-hidden="true"><span>▶</span></span><span>YouTube</span></div></div></section>
+      </div>
+    </main>
+    <footer><div class="footer-wheel" aria-hidden="true"></div><p>Karmaveer Bhaurao Patil College <span>|</span> Technoholic – Where Knowledge Meets Innovation...</p><strong>Together for a <span aria-hidden="true">🍃</span><br>Better Tomorrow</strong></footer>
+  </div>
+
+  <dialog id="register-dialog" aria-labelledby="register-title"><div class="dialog-inner"><button class="close-dialog" type="button" aria-label="Close dialog">×</button><p class="eyebrow">TECHNOHOLIC 6.0</p><h2 id="register-title">Register Now</h2><p>This form is a preview. Your information will not be sent or stored.</p><form id="registration-form"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label><label>College<input name="college" required></label><label>Event<select name="event" required><option value="">Select an event</option><option>Vibe Coding</option><option>Poster</option><option>Reel Making</option><option>Project Expo</option></select></label><button class="pill form-submit" type="submit">Preview registration ➜</button><p class="form-message" role="status" hidden>This is a preview only. No registration was sent or stored.</p></form></div></dialog>
+  <dialog id="event-dialog" aria-labelledby="event-dialog-title"><div class="dialog-inner"><button class="close-dialog" type="button" aria-label="Close dialog">×</button><p class="eyebrow">TECHNOHOLIC 6.0 · EVENTS</p><h2 id="event-dialog-title"></h2><p id="event-dialog-tagline"></p><p>No. of Participants: <strong id="event-dialog-count"></strong></p></div></dialog>
+  <dialog id="about-dialog" aria-labelledby="about-dialog-title"><div class="dialog-inner"><button class="close-dialog" type="button" aria-label="Close dialog">×</button><p class="eyebrow">WHERE KNOWLEDGE MEETS INNOVATION</p><h2 id="about-dialog-title">About Technoholic</h2><p>Technoholic is more than just an event – it’s a celebration of creativity, technology and talent. Join us for an exciting lineup of competitions, workshops and exhibitions where ideas turn into innovation, all in the spirit of the SDGs.</p></div></dialog>
+  <dialog id="video-dialog" aria-labelledby="video-dialog-title"><div class="dialog-inner"><button class="close-dialog" type="button" aria-label="Close dialog">×</button><p class="eyebrow">TECHNOHOLIC 6.0</p><h2 id="video-dialog-title">Previous Edition</h2><p>The poster contains no video link.</p></div></dialog>
+</body>
+</html>
